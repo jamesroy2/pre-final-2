@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JS Exercise 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>JS Exercise 2</h1>
+        
+        <div class="input-group">
+            <label>First Name:</label>
+            <input type="text" id="firstName">
+        </div>
+
+        <div class="input-group">
+            <label>Middle Name:</label>
+            <input type="text" id="middleName">
+        </div>
+
+        <div class="input-group">
+            <label>Last Name:</label>
+            <input type="text" id="lastName">
+        </div>
+
+        <div class="button-row">
+            <button onclick="generateFullname()">Generate Fullname</button>
+            <button onclick="clearEntries()">Clear Entries</button>
+        </div>
+
+        <p id="displayName">Full Name: <span id="result"></span></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
